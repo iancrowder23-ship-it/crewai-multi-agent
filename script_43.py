@@ -1,0 +1,6 @@
+return Crew(
+        agents=agents,
+        tasks=tasks,
+        process=Process.sequential,
+        verbose=verbose
+    )
